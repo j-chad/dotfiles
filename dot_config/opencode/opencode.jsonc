@@ -44,6 +44,18 @@
 			"model": "github-copilot/jc-fast#xhigh"
 		}
 	},
+	"mcp": {
+		"servers": {
+			"mcp-gateway": {
+				"type": "remote",
+				"url": "http://mcp-gateway.docker.internal/mcp",
+				"headers": {
+					"Authorization": "Bearer proxy-managed"
+				},
+				"disabled": true
+			}
+		}
+	},
 	"permissions": [
 		{ "action": "*", "resource": "*", "effect": "ask" },
 		{ "action": "read", "resource": "*", "effect": "allow" },
