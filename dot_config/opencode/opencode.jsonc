@@ -21,7 +21,7 @@
 		"github-copilot": {
 			"models": {
 				"jc-smart": {
-					"modelID": "claude-opus-5.5",
+					"modelID": "gpt-6.3-astra",
 					"name": "JC Smart"
 				},
 				"jc-balanced": {
