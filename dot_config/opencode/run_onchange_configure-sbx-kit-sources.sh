@@ -7,4 +7,5 @@ set -eu
 command -v sbx >/dev/null 2>&1 || { echo "no sbx, skipping" >&2; exit 0; }
 
 sbx settings set kit.allowedSources '["docker.io/","gitlab.com/j-chad/"]'
-echo "configured sbx kit.allowedSources"
+sbx settings set telemetry.disabled true
+echo "configured sbx"
